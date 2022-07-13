@@ -1,0 +1,1 @@
+[**Здесь**](https://practicum.yandex.ru/learn/web-plus/courses/18f38e1c-002a-4bf8-9dcb-163c5f1786bc/sprints/24170/topics/5494961d-dfac-4b5e-b21e-cfdcbe7a41fc/lessons/857d56f3-6486-4ac6-ab08-faccf2ee93b2/) страница с теорией практикума 

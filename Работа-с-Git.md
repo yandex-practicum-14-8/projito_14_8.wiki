@@ -1,1 +1,31 @@
-[**Здесь**](https://practicum.yandex.ru/learn/web-plus/courses/18f38e1c-002a-4bf8-9dcb-163c5f1786bc/sprints/24170/topics/5494961d-dfac-4b5e-b21e-cfdcbe7a41fc/lessons/857d56f3-6486-4ac6-ab08-faccf2ee93b2/) страница с теорией практикума 
+## [**Здесь**](https://practicum.yandex.ru/learn/web-plus/courses/18f38e1c-002a-4bf8-9dcb-163c5f1786bc/sprints/24170/topics/5494961d-dfac-4b5e-b21e-cfdcbe7a41fc/lessons/857d56f3-6486-4ac6-ab08-faccf2ee93b2/) страница с теорией практикума (ветки)
+
+## Но для удобства выпишу основные команды:
+
+1. Создание ветки: git branch
+
+    pwd # посмотрели, где находимся
+    git branch название_ветки (без пробелов!) # создали новую ветку
+    git branch # проверили, в какой ветке находимся
+    название_ветки # появилась новая ветка
+    * main # но мы пока находимся в ветке main
+
+
+2. Переключение в ветку: git checkout
+
+    git checkout -b название_ветки # создали и сразу переключились в эту ветку
+
+
+3. Делаем коммит: 
+
+    git branch
+    * название_ветки
+    main
+    git add . && git commit -m "Коммит"
+
+
+
+## Правила именования веток:
+
+* Если в ветке новая функциональность, будем начинать её имя со слова feature. Например, feature/header
+* Если в ветке будет вестись работа по исправлению багов, начинайте её название с bugfix. Например, bugfix/horizontal-scroll

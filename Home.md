@@ -1,1 +1,2 @@
-Welcome to the projito_14_8 wiki!
+Полезные страницы:
+* [Работа c Git](Работа-с-Git)
